@@ -1,0 +1,601 @@
+name,class,subject,marks
+Aaradhya Pal,8,Mathematics,97
+Aaradhya Pal,8,Science,93
+Aaradhya Pal,8,English,85
+Aaradhya Pal,8,Social Science,89
+Aaradhya Pal,8,Hindi,91
+Aaradhya Pal,8,Computer Science,98
+Abhinav Roy,8,Mathematics,81
+Abhinav Roy,8,Science,86
+Abhinav Roy,8,English,77
+Abhinav Roy,8,Social Science,70
+Abhinav Roy,8,Hindi,90
+Abhinav Roy,8,Computer Science,60
+Anushka Dutta,8,Mathematics,52
+Anushka Dutta,8,Science,65
+Anushka Dutta,8,English,58
+Anushka Dutta,8,Social Science,69
+Anushka Dutta,8,Hindi,68
+Anushka Dutta,8,Computer Science,54
+Chirag Lamba,8,Mathematics,64
+Chirag Lamba,8,Science,52
+Chirag Lamba,8,English,44
+Chirag Lamba,8,Social Science,43
+Chirag Lamba,8,Hindi,63
+Chirag Lamba,8,Computer Science,66
+Gaurav Bisht,8,Mathematics,65
+Gaurav Bisht,8,Science,48
+Gaurav Bisht,8,English,43
+Gaurav Bisht,8,Social Science,58
+Gaurav Bisht,8,Hindi,44
+Gaurav Bisht,8,Computer Science,58
+Hriday Khanna,8,Mathematics,40
+Hriday Khanna,8,Science,56
+Hriday Khanna,8,English,50
+Hriday Khanna,8,Social Science,48
+Hriday Khanna,8,Hindi,60
+Hriday Khanna,8,Computer Science,62
+Kashvi Jha,8,Mathematics,75
+Kashvi Jha,8,Science,66
+Kashvi Jha,8,English,77
+Kashvi Jha,8,Social Science,83
+Kashvi Jha,8,Hindi,59
+Kashvi Jha,8,Computer Science,79
+Lakshay Oberoi,8,Mathematics,49
+Lakshay Oberoi,8,Science,70
+Lakshay Oberoi,8,English,55
+Lakshay Oberoi,8,Social Science,61
+Lakshay Oberoi,8,Hindi,59
+Lakshay Oberoi,8,Computer Science,57
+Mira Kamath,8,Mathematics,70
+Mira Kamath,8,Science,50
+Mira Kamath,8,English,47
+Mira Kamath,8,Social Science,60
+Mira Kamath,8,Hindi,72
+Mira Kamath,8,Computer Science,50
+Moksh Seth,8,Mathematics,73
+Moksh Seth,8,Science,73
+Moksh Seth,8,English,51
+Moksh Seth,8,Social Science,71
+Moksh Seth,8,Hindi,49
+Moksh Seth,8,Computer Science,69
+Naina Bajaj,8,Mathematics,68
+Naina Bajaj,8,Science,74
+Naina Bajaj,8,English,71
+Naina Bajaj,8,Social Science,58
+Naina Bajaj,8,Hindi,67
+Naina Bajaj,8,Computer Science,83
+Pari Sachdeva,8,Mathematics,75
+Pari Sachdeva,8,Science,73
+Pari Sachdeva,8,English,90
+Pari Sachdeva,8,Social Science,89
+Pari Sachdeva,8,Hindi,91
+Pari Sachdeva,8,Computer Science,71
+Rishi Venkatesh,8,Mathematics,70
+Rishi Venkatesh,8,Science,63
+Rishi Venkatesh,8,English,75
+Rishi Venkatesh,8,Social Science,67
+Rishi Venkatesh,8,Hindi,64
+Rishi Venkatesh,8,Computer Science,66
+Ruhi Anand,8,Mathematics,74
+Ruhi Anand,8,Science,59
+Ruhi Anand,8,English,46
+Ruhi Anand,8,Social Science,51
+Ruhi Anand,8,Hindi,69
+Ruhi Anand,8,Computer Science,75
+Samar Dhillon,8,Mathematics,77
+Samar Dhillon,8,Science,79
+Samar Dhillon,8,English,72
+Samar Dhillon,8,Social Science,93
+Samar Dhillon,8,Hindi,84
+Samar Dhillon,8,Computer Science,71
+Tejas Wagh,8,Mathematics,81
+Tejas Wagh,8,Science,85
+Tejas Wagh,8,English,69
+Tejas Wagh,8,Social Science,81
+Tejas Wagh,8,Hindi,77
+Tejas Wagh,8,Computer Science,83
+Tia Mahajan,8,Mathematics,70
+Tia Mahajan,8,Science,57
+Tia Mahajan,8,English,59
+Tia Mahajan,8,Social Science,66
+Tia Mahajan,8,Hindi,74
+Tia Mahajan,8,Computer Science,83
+Vanya Mehra,8,Mathematics,58
+Vanya Mehra,8,Science,55
+Vanya Mehra,8,English,75
+Vanya Mehra,8,Social Science,72
+Vanya Mehra,8,Hindi,53
+Vanya Mehra,8,Computer Science,62
+Vivaan Chatterjee,8,Mathematics,58
+Vivaan Chatterjee,8,Science,60
+Vivaan Chatterjee,8,English,49
+Vivaan Chatterjee,8,Social Science,77
+Vivaan Chatterjee,8,Hindi,68
+Vivaan Chatterjee,8,Computer Science,76
+Zara Siddiqui,8,Mathematics,69
+Zara Siddiqui,8,Science,63
+Zara Siddiqui,8,English,47
+Zara Siddiqui,8,Social Science,50
+Zara Siddiqui,8,Hindi,59
+Zara Siddiqui,8,Computer Science,55
+Aarav Sharma,9,Mathematics,42
+Aarav Sharma,9,Science,65
+Aarav Sharma,9,English,50
+Aarav Sharma,9,Social Science,49
+Aarav Sharma,9,Hindi,49
+Aarav Sharma,9,Computer Science,46
+Aditya Kapoor,9,Mathematics,76
+Aditya Kapoor,9,Science,64
+Aditya Kapoor,9,English,80
+Aditya Kapoor,9,Social Science,60
+Aditya Kapoor,9,Hindi,59
+Aditya Kapoor,9,Computer Science,79
+Ananya Verma,9,Mathematics,62
+Ananya Verma,9,Science,64
+Ananya Verma,9,English,69
+Ananya Verma,9,Social Science,58
+Ananya Verma,9,Hindi,43
+Ananya Verma,9,Computer Science,59
+Arjun Nair,9,Mathematics,56
+Arjun Nair,9,Science,58
+Arjun Nair,9,English,82
+Arjun Nair,9,Social Science,76
+Arjun Nair,9,Hindi,62
+Arjun Nair,9,Computer Science,55
+Devansh Agarwal,9,Mathematics,77
+Devansh Agarwal,9,Science,91
+Devansh Agarwal,9,English,80
+Devansh Agarwal,9,Social Science,96
+Devansh Agarwal,9,Hindi,94
+Devansh Agarwal,9,Computer Science,94
+Diya Patel,9,Mathematics,59
+Diya Patel,9,Science,60
+Diya Patel,9,English,40
+Diya Patel,9,Social Science,57
+Diya Patel,9,Hindi,48
+Diya Patel,9,Computer Science,45
+Harsh Tiwari,9,Mathematics,54
+Harsh Tiwari,9,Science,58
+Harsh Tiwari,9,English,81
+Harsh Tiwari,9,Social Science,82
+Harsh Tiwari,9,Hindi,70
+Harsh Tiwari,9,Computer Science,80
+Isha Singh,9,Mathematics,73
+Isha Singh,9,Science,90
+Isha Singh,9,English,79
+Isha Singh,9,Social Science,95
+Isha Singh,9,Hindi,93
+Isha Singh,9,Computer Science,95
+Kabir Mehta,9,Mathematics,82
+Kabir Mehta,9,Science,76
+Kabir Mehta,9,English,83
+Kabir Mehta,9,Social Science,87
+Kabir Mehta,9,Hindi,77
+Kabir Mehta,9,Computer Science,94
+Krishna Yadav,9,Mathematics,53
+Krishna Yadav,9,Science,49
+Krishna Yadav,9,English,55
+Krishna Yadav,9,Social Science,61
+Krishna Yadav,9,Hindi,67
+Krishna Yadav,9,Computer Science,52
+Meera Iyer,9,Mathematics,52
+Meera Iyer,9,Science,43
+Meera Iyer,9,English,51
+Meera Iyer,9,Social Science,67
+Meera Iyer,9,Hindi,51
+Meera Iyer,9,Computer Science,59
+Nisha Kulkarni,9,Mathematics,45
+Nisha Kulkarni,9,Science,64
+Nisha Kulkarni,9,English,39
+Nisha Kulkarni,9,Social Science,63
+Nisha Kulkarni,9,Hindi,48
+Nisha Kulkarni,9,Computer Science,50
+Pooja Bansal,9,Mathematics,59
+Pooja Bansal,9,Science,57
+Pooja Bansal,9,English,53
+Pooja Bansal,9,Social Science,74
+Pooja Bansal,9,Hindi,65
+Pooja Bansal,9,Computer Science,67
+Riya Chopra,9,Mathematics,73
+Riya Chopra,9,Science,58
+Riya Chopra,9,English,51
+Riya Chopra,9,Social Science,76
+Riya Chopra,9,Hindi,56
+Riya Chopra,9,Computer Science,76
+Rohan Gupta,9,Mathematics,63
+Rohan Gupta,9,Science,62
+Rohan Gupta,9,English,64
+Rohan Gupta,9,Social Science,68
+Rohan Gupta,9,Hindi,69
+Rohan Gupta,9,Computer Science,78
+Saanvi Joshi,9,Mathematics,61
+Saanvi Joshi,9,Science,76
+Saanvi Joshi,9,English,68
+Saanvi Joshi,9,Social Science,85
+Saanvi Joshi,9,Hindi,79
+Saanvi Joshi,9,Computer Science,78
+Simran Kaur,9,Mathematics,61
+Simran Kaur,9,Science,75
+Simran Kaur,9,English,70
+Simran Kaur,9,Social Science,67
+Simran Kaur,9,Hindi,83
+Simran Kaur,9,Computer Science,84
+Tanvi Desai,9,Mathematics,56
+Tanvi Desai,9,Science,56
+Tanvi Desai,9,English,51
+Tanvi Desai,9,Social Science,66
+Tanvi Desai,9,Hindi,53
+Tanvi Desai,9,Computer Science,67
+Vihaan Reddy,9,Mathematics,76
+Vihaan Reddy,9,Science,52
+Vihaan Reddy,9,English,74
+Vihaan Reddy,9,Social Science,65
+Vihaan Reddy,9,Hindi,68
+Vihaan Reddy,9,Computer Science,54
+Yash Malhotra,9,Mathematics,58
+Yash Malhotra,9,Science,59
+Yash Malhotra,9,English,44
+Yash Malhotra,9,Social Science,56
+Yash Malhotra,9,Hindi,62
+Yash Malhotra,9,Computer Science,46
+Aisha Khan,10,Mathematics,67
+Aisha Khan,10,Science,75
+Aisha Khan,10,English,56
+Aisha Khan,10,Social Science,67
+Aisha Khan,10,Hindi,80
+Aisha Khan,10,Computer Science,54
+Anika Rao,10,Mathematics,65
+Anika Rao,10,Science,41
+Anika Rao,10,English,42
+Anika Rao,10,Social Science,58
+Anika Rao,10,Hindi,43
+Anika Rao,10,Computer Science,63
+Aryan Rathore,10,Mathematics,66
+Aryan Rathore,10,Science,70
+Aryan Rathore,10,English,70
+Aryan Rathore,10,Social Science,65
+Aryan Rathore,10,Hindi,73
+Aryan Rathore,10,Computer Science,63
+Dev Pandey,10,Mathematics,47
+Dev Pandey,10,Science,64
+Dev Pandey,10,English,58
+Dev Pandey,10,Social Science,73
+Dev Pandey,10,Hindi,60
+Dev Pandey,10,Computer Science,48
+Ishaan Bhatia,10,Mathematics,68
+Ishaan Bhatia,10,Science,72
+Ishaan Bhatia,10,English,68
+Ishaan Bhatia,10,Social Science,71
+Ishaan Bhatia,10,Hindi,87
+Ishaan Bhatia,10,Computer Science,81
+Karan Bhatt,10,Mathematics,93
+Karan Bhatt,10,Science,92
+Karan Bhatt,10,English,91
+Karan Bhatt,10,Social Science,75
+Karan Bhatt,10,Hindi,91
+Karan Bhatt,10,Computer Science,78
+Kavya Menon,10,Mathematics,77
+Kavya Menon,10,Science,92
+Kavya Menon,10,English,87
+Kavya Menon,10,Social Science,82
+Kavya Menon,10,Hindi,97
+Kavya Menon,10,Computer Science,87
+Lakshya Mishra,10,Mathematics,51
+Lakshya Mishra,10,Science,57
+Lakshya Mishra,10,English,78
+Lakshya Mishra,10,Social Science,68
+Lakshya Mishra,10,Hindi,80
+Lakshya Mishra,10,Computer Science,52
+Mohit Dubey,10,Mathematics,97
+Mohit Dubey,10,Science,68
+Mohit Dubey,10,English,87
+Mohit Dubey,10,Social Science,78
+Mohit Dubey,10,Hindi,83
+Mohit Dubey,10,Computer Science,68
+Neha Thakur,10,Mathematics,67
+Neha Thakur,10,Science,78
+Neha Thakur,10,English,70
+Neha Thakur,10,Social Science,64
+Neha Thakur,10,Hindi,81
+Neha Thakur,10,Computer Science,57
+Nikhil Bose,10,Mathematics,80
+Nikhil Bose,10,Science,74
+Nikhil Bose,10,English,70
+Nikhil Bose,10,Social Science,73
+Nikhil Bose,10,Hindi,60
+Nikhil Bose,10,Computer Science,58
+Pranav Pillai,10,Mathematics,76
+Pranav Pillai,10,Science,85
+Pranav Pillai,10,English,95
+Pranav Pillai,10,Social Science,98
+Pranav Pillai,10,Hindi,68
+Pranav Pillai,10,Computer Science,89
+Prisha Arora,10,Mathematics,71
+Prisha Arora,10,Science,53
+Prisha Arora,10,English,70
+Prisha Arora,10,Social Science,68
+Prisha Arora,10,Hindi,67
+Prisha Arora,10,Computer Science,51
+Rahul Saxena,10,Mathematics,71
+Rahul Saxena,10,Science,67
+Rahul Saxena,10,English,64
+Rahul Saxena,10,Social Science,76
+Rahul Saxena,10,Hindi,75
+Rahul Saxena,10,Computer Science,62
+Ritika Sen,10,Mathematics,63
+Ritika Sen,10,Science,55
+Ritika Sen,10,English,66
+Ritika Sen,10,Social Science,42
+Ritika Sen,10,Hindi,64
+Ritika Sen,10,Computer Science,57
+Siddharth Jain,10,Mathematics,81
+Siddharth Jain,10,Science,64
+Siddharth Jain,10,English,74
+Siddharth Jain,10,Social Science,74
+Siddharth Jain,10,Hindi,81
+Siddharth Jain,10,Computer Science,76
+Sneha Ghosh,10,Mathematics,63
+Sneha Ghosh,10,Science,70
+Sneha Ghosh,10,English,59
+Sneha Ghosh,10,Social Science,66
+Sneha Ghosh,10,Hindi,50
+Sneha Ghosh,10,Computer Science,66
+Tara Banerjee,10,Mathematics,82
+Tara Banerjee,10,Science,63
+Tara Banerjee,10,English,75
+Tara Banerjee,10,Social Science,88
+Tara Banerjee,10,Hindi,82
+Tara Banerjee,10,Computer Science,87
+Varun Chauhan,10,Mathematics,59
+Varun Chauhan,10,Science,65
+Varun Chauhan,10,English,69
+Varun Chauhan,10,Social Science,61
+Varun Chauhan,10,Hindi,70
+Varun Chauhan,10,Computer Science,56
+Zoya Ansari,10,Mathematics,81
+Zoya Ansari,10,Science,80
+Zoya Ansari,10,English,71
+Zoya Ansari,10,Social Science,74
+Zoya Ansari,10,Hindi,88
+Zoya Ansari,10,Computer Science,76
+Aditi Prasad,11,Physics,55
+Aditi Prasad,11,Chemistry,63
+Aditi Prasad,11,Mathematics,65
+Aditi Prasad,11,Biology,65
+Aditi Prasad,11,English,56
+Aditi Prasad,11,Computer Science,77
+Atharv Kulshreshtha,11,Physics,73
+Atharv Kulshreshtha,11,Chemistry,92
+Atharv Kulshreshtha,11,Mathematics,98
+Atharv Kulshreshtha,11,Biology,97
+Atharv Kulshreshtha,11,English,87
+Atharv Kulshreshtha,11,Computer Science,87
+Avni Trivedi,11,Physics,91
+Avni Trivedi,11,Chemistry,87
+Avni Trivedi,11,Mathematics,65
+Avni Trivedi,11,Biology,85
+Avni Trivedi,11,English,84
+Avni Trivedi,11,Computer Science,84
+Ayaan Qureshi,11,Physics,56
+Ayaan Qureshi,11,Chemistry,56
+Ayaan Qureshi,11,Mathematics,73
+Ayaan Qureshi,11,Biology,70
+Ayaan Qureshi,11,English,71
+Ayaan Qureshi,11,Computer Science,84
+Dhruv Awasthi,11,Physics,88
+Dhruv Awasthi,11,Chemistry,61
+Dhruv Awasthi,11,Mathematics,65
+Dhruv Awasthi,11,Biology,72
+Dhruv Awasthi,11,English,60
+Dhruv Awasthi,11,Computer Science,72
+Ira Naidu,11,Physics,53
+Ira Naidu,11,Chemistry,64
+Ira Naidu,11,Mathematics,66
+Ira Naidu,11,Biology,66
+Ira Naidu,11,English,56
+Ira Naidu,11,Computer Science,42
+Jai Deshmukh,11,Physics,67
+Jai Deshmukh,11,Chemistry,70
+Jai Deshmukh,11,Mathematics,76
+Jai Deshmukh,11,Biology,69
+Jai Deshmukh,11,English,89
+Jai Deshmukh,11,Computer Science,91
+Kiara Fernandes,11,Physics,48
+Kiara Fernandes,11,Chemistry,47
+Kiara Fernandes,11,Mathematics,47
+Kiara Fernandes,11,Biology,58
+Kiara Fernandes,11,English,55
+Kiara Fernandes,11,Computer Science,45
+Mahi Chaudhary,11,Physics,78
+Mahi Chaudhary,11,Chemistry,49
+Mahi Chaudhary,11,Mathematics,66
+Mahi Chaudhary,11,Biology,71
+Mahi Chaudhary,11,English,65
+Mahi Chaudhary,11,Computer Science,49
+Myra Das,11,Physics,89
+Myra Das,11,Chemistry,79
+Myra Das,11,Mathematics,90
+Myra Das,11,Biology,79
+Myra Das,11,English,72
+Myra Das,11,Computer Science,74
+Navya Shetty,11,Physics,55
+Navya Shetty,11,Chemistry,46
+Navya Shetty,11,Mathematics,47
+Navya Shetty,11,Biology,60
+Navya Shetty,11,English,54
+Navya Shetty,11,Computer Science,45
+Parth Sinha,11,Physics,44
+Parth Sinha,11,Chemistry,62
+Parth Sinha,11,Mathematics,54
+Parth Sinha,11,Biology,52
+Parth Sinha,11,English,54
+Parth Sinha,11,Computer Science,54
+Pihu Srivastava,11,Physics,80
+Pihu Srivastava,11,Chemistry,76
+Pihu Srivastava,11,Mathematics,76
+Pihu Srivastava,11,Biology,65
+Pihu Srivastava,11,English,60
+Pihu Srivastava,11,Computer Science,64
+Reyansh Goel,11,Physics,45
+Reyansh Goel,11,Chemistry,40
+Reyansh Goel,11,Mathematics,66
+Reyansh Goel,11,Biology,39
+Reyansh Goel,11,English,65
+Reyansh Goel,11,Computer Science,48
+Rudra Pawar,11,Physics,91
+Rudra Pawar,11,Chemistry,92
+Rudra Pawar,11,Mathematics,85
+Rudra Pawar,11,Biology,74
+Rudra Pawar,11,English,76
+Rudra Pawar,11,Computer Science,79
+Samarth Hegde,11,Physics,58
+Samarth Hegde,11,Chemistry,55
+Samarth Hegde,11,Mathematics,64
+Samarth Hegde,11,Biology,38
+Samarth Hegde,11,English,40
+Samarth Hegde,11,Computer Science,67
+Sara Dsouza,11,Physics,73
+Sara Dsouza,11,Chemistry,69
+Sara Dsouza,11,Mathematics,98
+Sara Dsouza,11,Biology,84
+Sara Dsouza,11,English,70
+Sara Dsouza,11,Computer Science,95
+Shreya Mukherjee,11,Physics,72
+Shreya Mukherjee,11,Chemistry,90
+Shreya Mukherjee,11,Mathematics,80
+Shreya Mukherjee,11,Biology,90
+Shreya Mukherjee,11,English,78
+Shreya Mukherjee,11,Computer Science,71
+Tushar Rawat,11,Physics,48
+Tushar Rawat,11,Chemistry,65
+Tushar Rawat,11,Mathematics,48
+Tushar Rawat,11,Biology,67
+Tushar Rawat,11,English,73
+Tushar Rawat,11,Computer Science,53
+Veer Solanki,11,Physics,42
+Veer Solanki,11,Chemistry,53
+Veer Solanki,11,Mathematics,64
+Veer Solanki,11,Biology,51
+Veer Solanki,11,English,66
+Veer Solanki,11,Computer Science,68
+Aarohi Hooda,12,Physics,64
+Aarohi Hooda,12,Chemistry,56
+Aarohi Hooda,12,Mathematics,52
+Aarohi Hooda,12,Biology,77
+Aarohi Hooda,12,English,59
+Aarohi Hooda,12,Computer Science,76
+Aman Tandon,12,Physics,40
+Aman Tandon,12,Chemistry,58
+Aman Tandon,12,Mathematics,51
+Aman Tandon,12,Biology,64
+Aman Tandon,12,English,46
+Aman Tandon,12,Computer Science,39
+Anvi Kohli,12,Physics,63
+Anvi Kohli,12,Chemistry,90
+Anvi Kohli,12,Mathematics,88
+Anvi Kohli,12,Biology,78
+Anvi Kohli,12,English,67
+Anvi Kohli,12,Computer Science,78
+Bhavya Lal,12,Physics,67
+Bhavya Lal,12,Chemistry,66
+Bhavya Lal,12,Mathematics,59
+Bhavya Lal,12,Biology,79
+Bhavya Lal,12,English,80
+Bhavya Lal,12,Computer Science,78
+Charvi Ahuja,12,Physics,45
+Charvi Ahuja,12,Chemistry,59
+Charvi Ahuja,12,Mathematics,39
+Charvi Ahuja,12,Biology,55
+Charvi Ahuja,12,English,43
+Charvi Ahuja,12,Computer Science,40
+Daksh Rana,12,Physics,70
+Daksh Rana,12,Chemistry,58
+Daksh Rana,12,Mathematics,54
+Daksh Rana,12,Biology,69
+Daksh Rana,12,English,68
+Daksh Rana,12,Computer Science,75
+Esha Batra,12,Physics,69
+Esha Batra,12,Chemistry,67
+Esha Batra,12,Mathematics,61
+Esha Batra,12,Biology,67
+Esha Batra,12,English,43
+Esha Batra,12,Computer Science,56
+Jiya Sethi,12,Physics,68
+Jiya Sethi,12,Chemistry,64
+Jiya Sethi,12,Mathematics,83
+Jiya Sethi,12,Biology,78
+Jiya Sethi,12,English,83
+Jiya Sethi,12,Computer Science,56
+Kriti Dixit,12,Physics,56
+Kriti Dixit,12,Chemistry,61
+Kriti Dixit,12,Mathematics,52
+Kriti Dixit,12,Biology,44
+Kriti Dixit,12,English,64
+Kriti Dixit,12,Computer Science,56
+Kunal Sood,12,Physics,63
+Kunal Sood,12,Chemistry,48
+Kunal Sood,12,Mathematics,55
+Kunal Sood,12,Biology,54
+Kunal Sood,12,English,41
+Kunal Sood,12,Computer Science,50
+Laksh Anand,12,Physics,49
+Laksh Anand,12,Chemistry,54
+Laksh Anand,12,Mathematics,53
+Laksh Anand,12,Biology,38
+Laksh Anand,12,English,37
+Laksh Anand,12,Computer Science,52
+Madhav Kashyap,12,Physics,67
+Madhav Kashyap,12,Chemistry,46
+Madhav Kashyap,12,Mathematics,50
+Madhav Kashyap,12,Biology,48
+Madhav Kashyap,12,English,44
+Madhav Kashyap,12,Computer Science,53
+Muskan Rastogi,12,Physics,44
+Muskan Rastogi,12,Chemistry,52
+Muskan Rastogi,12,Mathematics,54
+Muskan Rastogi,12,Biology,71
+Muskan Rastogi,12,English,72
+Muskan Rastogi,12,Computer Science,68
+Neil Fernandes,12,Physics,71
+Neil Fernandes,12,Chemistry,69
+Neil Fernandes,12,Mathematics,45
+Neil Fernandes,12,Biology,49
+Neil Fernandes,12,English,44
+Neil Fernandes,12,Computer Science,69
+Om Prakash,12,Physics,62
+Om Prakash,12,Chemistry,63
+Om Prakash,12,Mathematics,67
+Om Prakash,12,Biology,59
+Om Prakash,12,English,76
+Om Prakash,12,Computer Science,75
+Palak Goyal,12,Physics,64
+Palak Goyal,12,Chemistry,58
+Palak Goyal,12,Mathematics,45
+Palak Goyal,12,Biology,49
+Palak Goyal,12,English,50
+Palak Goyal,12,Computer Science,60
+Ritvik Narang,12,Physics,91
+Ritvik Narang,12,Chemistry,78
+Ritvik Narang,12,Mathematics,88
+Ritvik Narang,12,Biology,94
+Ritvik Narang,12,English,89
+Ritvik Narang,12,Computer Science,85
+Shaurya Gill,12,Physics,74
+Shaurya Gill,12,Chemistry,92
+Shaurya Gill,12,Mathematics,75
+Shaurya Gill,12,Biology,86
+Shaurya Gill,12,English,94
+Shaurya Gill,12,Computer Science,91
+Trisha Bhargava,12,Physics,87
+Trisha Bhargava,12,Chemistry,81
+Trisha Bhargava,12,Mathematics,100
+Trisha Bhargava,12,Biology,79
+Trisha Bhargava,12,English,77
+Trisha Bhargava,12,Computer Science,92
+Yuvraj Chandra,12,Physics,80
+Yuvraj Chandra,12,Chemistry,85
+Yuvraj Chandra,12,Mathematics,76
+Yuvraj Chandra,12,Biology,80
+Yuvraj Chandra,12,English,63
+Yuvraj Chandra,12,Computer Science,66
