@@ -38,26 +38,36 @@
 
 # 🧠 Concepts Used
 
-Pandas DataFrame <br>
-Data Filtering & Aggregation <br>
-GroupBy & Pivot Table<br>
-Statistical Analysis (mean, etc.)<br>
-Streamlit UI<br>
+<ul>
+    <li>Pandas DataFrame</li>
+    <li>Data Filtering &amp; Aggregation</li>
+    <li>GroupBy &amp; Pivot Table</li>
+    <li>Statistical Analysis (mean, etc.)</li>
+    <li>Streamlit UI</li>
+</ul>
 
 # 🛠️ Tech Stack
 
-Python 🐍 <br>
-Pandas 📊 <br> 
-Streamlit 🌐 <br>
+<ul>
+    <li>Python 🐍</li>
+    <li>Pandas 📊</li>
+    <li>Streamlit 🌐</li>
+</ul>
 
 # 📂 Dataset Format
 
-Name (Student Name) <br>
-Subject (Subject Name) <br>
-Marks (Numerical Score) <br>
+HTMLWrap linesCopied
+
+<ul>
+    <li>Name (Student Name)</li>
+    <li>Subject (Subject Name)</li>
+    <li>Marks (Numerical Score)</li>
+</ul>
 
 # 💡 How to Use
-Launch the app and use the Sidebar to upload your student CSV file. <br>
-Navigate through the 📌 Menu to select different analysis modes. <br>
-For the Pass/Fail section, use the slider to adjust the threshold dynamically. <br>
-In the Topper section, input the number of top-performing students you wish to display.<br>
+<ul>
+    <li>Launch the app and use the Sidebar to upload your student CSV file.</li>
+    <li>Navigate through the 📌 Menu to select different analysis modes.</li>
+    <li>For the Pass/Fail section, use the slider to adjust the threshold dynamically.</li>
+    <li>In the Topper section, input the number of top-performing students you wish to display.</li>
+</ul>
