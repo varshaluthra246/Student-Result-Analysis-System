@@ -2,6 +2,8 @@
 
 # 🎥 Project Preview:
 
+<a href = "https://ai-interview-prep-system.streamlit.app/">View LIVE PROJECT</a>
+
 # Welcome Page
 
 <img width="1920" height="880" alt="img1" src="https://github.com/user-attachments/assets/bfdb57f0-5c74-4477-8d7a-21abbecf7e81" />
