@@ -2,7 +2,7 @@
 
 # 🎥 Project Preview:
 
-<a href = "https://ai-interview-prep-system.streamlit.app/">View LIVE PROJECT</a>
+<a href = "https://student-result-analysis-project.streamlit.app/">View LIVE PROJECT</a>
 
 # Welcome Page
 
